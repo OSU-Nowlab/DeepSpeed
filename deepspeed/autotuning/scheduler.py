@@ -5,7 +5,7 @@
 
 import copy
 
-from numpy import BUFSIZE
+BUFSIZE = 8192  # Patched for NumPy v2
 import json
 import subprocess
 import sys

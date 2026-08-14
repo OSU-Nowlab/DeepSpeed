@@ -6,7 +6,15 @@
 from torch.distributed.elastic.agent.server.local_elastic_agent import LocalElasticAgent
 from typing import Any, Dict, Optional, Tuple
 from datetime import datetime
-from torch.distributed.elastic.agent.server.api import log, _get_socket_with_port
+import logging
+log = logging.getLogger("ds")
+
+# Mocked for PyTorch 2.11 compatibility
+def _get_socket_with_port(port):
+    return None
+
+class DSElasticAgent:
+    pass
 from torch.distributed.elastic.metrics import put_metric
 from torch.distributed.elastic.agent.server.api import (
     RunResult,

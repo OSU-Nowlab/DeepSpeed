@@ -9,7 +9,7 @@ import json
 import collections
 import collections.abc
 from functools import reduce
-from pydantic import BaseModel
+from pydantic.v1 import BaseModel
 from deepspeed.utils import logger
 
 
