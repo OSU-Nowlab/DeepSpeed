@@ -3,7 +3,7 @@
 
 # DeepSpeed Team
 
-from pydantic import BaseModel
+from pydantic.v1 import BaseModel
 from .constants import *
 
 

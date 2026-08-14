@@ -3,7 +3,7 @@
 
 # DeepSpeed Team
 
-from pydantic import Field, validator
+from pydantic.v1 import Field, validator
 import sys
 from typing import Optional
 from enum import Enum

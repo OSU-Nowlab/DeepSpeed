@@ -3,7 +3,7 @@
 
 # DeepSpeed Team
 
-from pydantic import Field, validator
+from pydantic.v1 import Field, validator
 from enum import Enum
 from pathlib import Path
 from deepspeed.runtime.config_utils import DeepSpeedConfigModel, pp_int
